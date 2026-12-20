@@ -12,7 +12,6 @@ import jax.numpy as jnp
 
 
 def make_prng_key(seed):
-    # TODO: wrap a Python integer seed into a JAX PRNG key (uint32 array of shape (2,))
     return jax.random.PRNGKey(seed)
 
 # Step 2 - split_prng_key (not yet solved)
